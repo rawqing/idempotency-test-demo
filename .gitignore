@@ -1,0 +1,34 @@
+# ---- Python 字节码 / 缓存 ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ---- 打包 / 依赖 ----
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- 测试 / 工具缓存 ----
+.pytest_cache/
+.cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+env/
+
+# ---- IDE ----
+.idea/
+.vscode/
+*.swp
+
+# ---- 操作系统 ----
+.DS_Store
+Thumbs.db
+
+# ---- 本地生成物（如图片等，按需保留） ----
+generated-images/
